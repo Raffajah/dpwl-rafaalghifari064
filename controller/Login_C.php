@@ -7,7 +7,7 @@
             $isipsn['psn'] = $this->session->set_flashdata('pesan');
             $this->load->view('login', $isipsn);
         }
-        public function penyewa()
+        public function penyewa() 
         {
         $this->session->set_userdata('userplg', 'penyewa');
         $dt['EmPlg'] = $this->session->userdata('EmailPlg');
