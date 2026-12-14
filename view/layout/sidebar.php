@@ -90,6 +90,12 @@
                                 <p>Data Penyewa UTS</p>
                             </a>
                         </li>
+                        <li class="nav-item">
+                            <a href="<?= base_url('Sewa_C/data_bayar') ?>" class="nav-link">
+                                <i class="far fa-circle nav-icon"></i>
+                                <p>Data Pembayaran</p>
+                            </a>
+                        </li>
 
                         <li class="nav-item">
                             <a href="<?= base_url('Penyewa_C/index') ?>" class="nav-link">
