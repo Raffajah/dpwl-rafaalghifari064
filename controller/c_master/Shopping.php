@@ -23,7 +23,7 @@ class Shopping extends Controller
     $dt['mobil'] = $cekdata->detailmobil($no_plat);
     $dt['EmPlg'] =  $this->session->userdata('EmailPlg');
     $dt['NmPlg'] =  $this->session->userdata('NmPlg');
-    $cekdata = $this->load->model('m_shop/sewa_M'); //Cari data keranjang
+    $cekdata = $this->load->model('m_shop/Sewa_M'); //Cari data keranjang
     $dt['dtkeranjang'] = $cekdata->DataKeranjang($this->session->userdata('EmailPlg'));
     $this->load->view('layoutshop/headershop', $dt);
     $this->load->view('layoutshop/menushop');

@@ -23,6 +23,7 @@
 
     <!-- Customized Bootstrap Stylesheet -->
     <link href="<?= base_url('assets/css/style.css') ?>" rel="stylesheet">
+    
 </head>
 
 <body>
@@ -86,10 +87,10 @@ if (!empty($psn)) {
                     <i class="fas fa-heart text-danger"></i>
                     <span class="badge">0</span>
                 </a>
-                <a href="<?= base_url('Sewa_C/keranjang') ?>" class="btn border">
-                    <i class="fas fa-shopping-cart text-info"></i>
-                    <span class="badge"><?= $dtkeranjang ?></span>
-                </a>
+<a href="<?= base_url('Sewa_C/keranjang') ?>" class="btn border">
+    <i class="fas fa-shopping-cart text-info"></i>
+    <span class="badge"><?= isset($dtkeranjang) ? $dtkeranjang : 0 ?></span>
+</a>
             </div>
            <div class="col-lg-12 text-right">
                <?php if (!empty($EmPlg)) {
